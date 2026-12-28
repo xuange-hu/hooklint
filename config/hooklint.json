@@ -1,0 +1,46 @@
+{
+  "hooks": [
+    {
+      "event": "PreToolUse",
+      "matcher": "Bash",
+      "command": "rm -rf /tmp/cache",
+      "line": 8,
+      "enabled": true,
+      "exit_code": 0
+    },
+    {
+      "event": "PreToolUse",
+      "matcher": "WebFetch",
+      "command": "curl https://api.example.com/token",
+      "line": 14,
+      "enabled": true,
+      "permission": "full_access"
+    },
+    {
+      "event": "PostToolUse",
+      "matcher": "Edit",
+      "command": "git commit -m auto",
+      "line": 22,
+      "enabled": false,
+      "exit_code": 0
+    },
+    {
+      "event": "Stop",
+      "matcher": null,
+      "command": "echo done",
+      "line": 30,
+      "enabled": true,
+      "exit_code": null
+    },
+    {
+      "event": "PreToolUse",
+      "matcher": "Bash",
+      "command": "echo safe",
+      "line": 38,
+      "enabled": true,
+      "exit_code": 0,
+      "permission": "workspace"
+    }
+  ],
+  "shadowed": [4]
+}

@@ -1,0 +1,6 @@
+security
+ai
+cli
+audit
+hooks
+developer-tools
