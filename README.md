@@ -22,7 +22,7 @@ hooklint 把这些信号变成**可复核的证据**：每条结论带 `file:lin
 pip install -e .
 
 # 2. 跑一次审计（用自带的真实夹具）
-hooklint --input config/hooklint.json --fail-on high
+hooklint --input config/hooklint.json --fail-on none
 
 # 3. 接入 CI 门禁
 hooklint --input config/hooklint.json --fail-on critical
