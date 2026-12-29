@@ -1,5 +1,9 @@
 # hooklint
 
+![tests](https://img.shields.io/badge/tests-13%20passing-brightgreen)
+![python](https://img.shields.io/badge/python-3.10%2B-blue)
+![license](https://img.shields.io/badge/license-MIT-green)
+
 > **静态审查 Agent 生命周期 Hooks 配置，让危险命令、缺失退出码与静默失效无处藏身。**
 
 **解决谁的什么痛点**：hooks 在生命周期边界执行 shell 命令，若缺退出码约束或配了危险命令，会静默放行危险操作；规则失效时无人察觉。

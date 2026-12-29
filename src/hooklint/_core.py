@@ -85,6 +85,8 @@ def analyze(data: dict) -> Report:
         r.hooks += 1
         r.events[event] = r.events.get(event, 0) + 1
 
+        # 注意：event 已被兜底成 "unknown-event"，判别原始字段是否缺失，
+        # 否则 HK006 永远不可能触发（死规则）。
         if not hook.get("matcher") and not hook.get("event"):
             r.add("HK006", where, f"hook at {where} has no event name or matcher")
 
