@@ -4,6 +4,9 @@
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
+**30-second pitch (copy-paste)**
+Review the agent lifecycle hooks before they run, not after they hurt you. hooklint statically audits PreToolUse / PostToolUse / Stop hook configs for dangerous commands, missing exit-code constraints that make failures fail open, rules silently disabled, and over-broad permissions — every finding carries a rule ID and a hook index with line number you can open and check. Zero-dependency Python, one command, exit=1 on critical for CI.
+
 > **静态审查 Agent 生命周期 Hooks 配置，让危险命令、缺失退出码与静默失效无处藏身。**
 
 **解决谁的什么痛点**：hooks 在生命周期边界执行 shell 命令，若缺退出码约束或配了危险命令，会静默放行危险操作；规则失效时无人察觉。
